@@ -6,6 +6,8 @@ import vuetify from 'vite-plugin-vuetify'
 
 // https://vitejs.dev/config/
 export default defineConfig({
+  // GitHub Pages ではリポジトリ名のディレクトリで配信される。
+  base: '/image-manipulation/',
   plugins: [
     vue(),
     vuetify({ autoImport: true }),

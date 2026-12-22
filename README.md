@@ -2,7 +2,7 @@
 
 Simple image editor and color picker that runs entirely in the browser, built with Vue 3, Vuetify and the Canvas API
 
-<https://cralfa-image-manipulation.netlify.app/>
+<https://cralfa.github.io/image-manipulation/>
 
 ## Features
 
@@ -29,3 +29,5 @@ $ npm run dev
 $ npm run build
 $ npm run preview
 ```
+
+Pushing to `master` deploys the site to GitHub Pages.
